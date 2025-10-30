@@ -1,0 +1,10 @@
+# Should be mirrored in pyproject.toml
+cmake>=3.26
+ninja
+packaging
+setuptools>=78.1.1
+setuptools-scm>=8
+torch==2.6.0
+wheel
+regex
+jinja2>=3.1.6
